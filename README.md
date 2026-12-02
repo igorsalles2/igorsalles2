@@ -1,28 +1,27 @@
 <div align="center">
 <img width="100%" alt="Igor Sales" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0A192F,100:00BFFF&height=220&section=header&text=IGOR%20SALES&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Technology%20%7C%20Engineering%20%7C%20Innovation&descAlignY=60"/>
-<img width="650" alt="System initialization" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Initializing+system...;System+online.;Future+Computer+Engineer;JavaScript+Student;Think.+Build.+Evolve."/>
+<img width="650" alt="System initialization" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Initializing+system...;System+online.;Future+Computer+Engineer;Think.+Build.+Evolve."/>
 
 ![Status](https://img.shields.io/badge/SYSTEM-ONLINE-00BFFF?style=for-the-badge&labelColor=0D1117)
 ![Location](https://img.shields.io/badge/LOCATION-BRAZIL-00BFFF?style=for-the-badge&labelColor=0D1117)
 </div>
 
 ---
-## ◈ 01 — ABOUT ME
+## ◈ ABOUT ME
 
 ```yaml
 user: Igor Sales
 location: São Paulo, Brazil
-education: Computer Engineering — 2027
+education: Computer Engineering — planned for 2027
 background: Accounting Technician
 currently_learning: JavaScript
 interests: [Software Development, AI, Technology]
 status: Continuous Learning
 ```
 
-Sou apaixonado por tecnologia e inovação. Atualmente estudo JavaScript e desenvolvo projetos pessoais. Em 2027, pretendo iniciar minha graduação em Engenharia da Computação, explorando software, hardware e inteligência artificial.
 
 ---
-## ◈ 02 — TECH STACK & TOOLS
+## ◈ TECH STACK & TOOLS
 <div align="center">
 
 ### Development
@@ -43,7 +42,7 @@ Sou apaixonado por tecnologia e inovação. Atualmente estudo JavaScript e desen
 </div>
 
 ---
-## ◈ 03 — FEATURED PROJECTS
+## ◈ FEATURED PROJECTS
 <table><tr><td width="50%" valign="top">
 <h3>◈ Professional Portfolio</h3>
 <p>Portfólio profissional com interface moderna, animações e apresentação de projetos.</p>
@@ -55,29 +54,18 @@ Sou apaixonado por tecnologia e inovação. Atualmente estudo JavaScript e desen
 </td></tr></table>
 
 ---
-## ◈ 04 — CURRENT OBJECTIVES
+## ◈ LEARNING ROADMAP
 ```bash
 igor@system:~$ ./career-roadmap
-[OK] Excel Advanced
-[>>] Improving Power BI skills
-[>>] Learning JavaScript
-[>>] Building personal projects
-[>>] Exploring Artificial Intelligence
-[  ] Start Computer Engineering — 2027
+[>>] Practice programming logic and JavaScript
+[  ] Explore hardware and computer architecture
+[  ] Build more complete software projects
 [  ] Contribute to open-source projects
 > System ready for the next challenge.
 ```
 
 ---
-## ◈ 05 — GITHUB ANALYTICS
-<div align="center">
-<img width="49%" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=igorsalles2&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00BFFF&icon_color=00BFFF&text_color=C9D1D9"/>
-<img width="49%" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=igorsalles2&layout=compact&hide_border=true&bg_color=0D1117&title_color=00BFFF&text_color=C9D1D9"/>
-<img width="75%" alt="Streak" src="https://streak-stats.demolab.com?user=igorsalles2&theme=github-dark-blue&hide_border=true"/>
-</div>
-
----
-## ◈ 06 — CONTRIBUTION MATRIX
+## ◈ CONTRIBUTION MATRIX
 <div align="center">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/igorsalles2/igorsalles2/output/github-contribution-grid-snake-dark.svg"/>
@@ -87,13 +75,11 @@ igor@system:~$ ./career-roadmap
 </div>
 
 ---
-## ◈ 07 — ESTABLISH CONNECTION
+## ◈ CONNECT WITH ME
 <div align="center">
 <a href="https://www.linkedin.com/in/igor-sales01/"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge"/></a>
 <a href="https://igorsales.netlify.app/"><img alt="Portfolio" src="https://img.shields.io/badge/PORTFOLIO-00BFFF?style=for-the-badge"/></a>
-<a href="https://github.com/igorsalles2"><img alt="GitHub" src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github"/></a>
 
-![Visitors](https://komarev.com/ghpvc/?username=igorsalles2&label=PROFILE+VIEWS&color=00BFFF&style=for-the-badge)
 
 **DESIGNED BY IGOR SALES**
 
