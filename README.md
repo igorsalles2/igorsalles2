@@ -39,6 +39,7 @@ status: Continuous Learning
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge)
 ![Claude](https://img.shields.io/badge/Claude_AI-D97757?style=for-the-badge&logo=claude&logoColor=white)
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge)
+![Lovable](https://img.shields.io/badge/Lovable-FF5A8A?style=for-the-badge&logo=lovable&logoColor=white)
 </div>
 
 ---
