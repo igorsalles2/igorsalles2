@@ -27,7 +27,7 @@ Sou apaixonado por tecnologia e inovação. Atualmente estudo JavaScript e desen
 
 ### Development
 ![HTML](https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5)
-![CSS](https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css)
+![CSS](https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3)
 ![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript)
 
 ### Tools & Environment
@@ -77,17 +77,7 @@ igor@system:~$ ./career-roadmap
 </div>
 
 ---
-## ◈ 06 — ACTIVITY MONITOR
-<img width="100%" alt="Activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=igorsalles2&bg_color=0D1117&color=00BFFF&line=00BFFF&point=FFFFFF&area=true&hide_border=true&custom_title=System%20Activity%20Monitor"/>
-
----
-## ◈ 07 — ACHIEVEMENTS
-<div align="center">
-<img width="100%" alt="GitHub trophies" src="https://github-profile-trophy.vercel.app/?username=igorsalles2&theme=algolia&no-frame=true&no-bg=true&column=4"/>
-</div>
-
----
-## ◈ 08 — CONTRIBUTION MATRIX
+## ◈ 06 — CONTRIBUTION MATRIX
 <div align="center">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/igorsalles2/igorsalles2/output/github-contribution-grid-snake-dark.svg"/>
@@ -97,13 +87,13 @@ igor@system:~$ ./career-roadmap
 </div>
 
 ---
-## ◈ 09 — ESTABLISH CONNECTION
+## ◈ 07 — ESTABLISH CONNECTION
 <div align="center">
 <a href="https://www.linkedin.com/in/igor-sales01/"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge"/></a>
 <a href="https://igorsales.netlify.app/"><img alt="Portfolio" src="https://img.shields.io/badge/PORTFOLIO-00BFFF?style=for-the-badge"/></a>
 <a href="https://github.com/igorsalles2"><img alt="GitHub" src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github"/></a>
 
-![Visitors](https://komarev.com/ghpvc/?username=igorsalles2&label=PROFILE+VISITORS&color=00BFFF&style=for-the-badge)
+![Visitors](https://komarev.com/ghpvc/?username=igorsalles2&label=PROFILE+VIEWS&color=00BFFF&style=for-the-badge)
 
 **DESIGNED BY IGOR SALES**
 
